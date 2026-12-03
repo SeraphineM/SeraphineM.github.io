@@ -214,3 +214,11 @@ iframe {
   .hero .profile-img { width: 140px; height: 140px; }
   iframe { height: 520px !important; }
 }
+
+/* ---- Current project cards ---- */
+.proj-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.1rem; margin: 1.5rem 0 2.5rem; }
+.proj-grid .thumb { height: 160px; display: flex; align-items: center; justify-content: center; border-bottom: 1px solid var(--rule); padding-bottom: 0.9rem; margin-bottom: 0.9rem; }
+.proj-grid .thumb p { margin: 0; }
+.proj-grid .thumb img { max-height: 145px; max-width: 100%; width: auto; object-fit: contain; }
+@media (max-width: 640px) { .proj-grid { grid-template-columns: 1fr; } }
+.proj-grid .dash-launch { white-space: nowrap; }

@@ -14,7 +14,7 @@ toc: false
 
 [School of Social and Political Science, University of Melbourne]{.affiliation}
 
-[Australian Research Council DECRA Fellow]{.credential}
+[Australian Research Council DECRA Fellow · Co-Director, V-Dem Regional Centre for Australia and New Zealand]{.credential}
 
 ::: {.contact-links}
 [LinkedIn](https://www.linkedin.com/in/dr-seraphine-f-maerz-410286327/) · [GitHub](https://github.com/SeraphineM) · [Google Scholar](https://scholar.google.com/citations?user=Bp3m4N0AAAAJ&hl=de)
@@ -22,15 +22,81 @@ toc: false
 :::
 
 ::: {.about}
-I am a computational social scientist and Senior Lecturer in Political Science (Research Methods) at the [University of Melbourne](https://findanexpert.unimelb.edu.au/profile/1051597-seraphine-maerz). My work pairs large-scale text and digital behavioural data with automated text analysis and large language models (LLMs) to study political communication and democratic resilience. Before Melbourne, I held positions as Assistant Professor at the [Goethe University](https://www.goethe-university-frankfurt.de/en?locale=en) in Frankfurt am Main, Germany, and the [Varieties of Democracy (V-Dem) Institute](https://www.v-dem.net/) in Gothenburg, Sweden.
+I am a computational social scientist at the [University of Melbourne](https://findanexpert.unimelb.edu.au/profile/1051597-seraphine-maerz). My research pairs large-scale text and digital behavioural data with automated text analysis and large language models (LLMs) to study political communication, digital authoritarianism, and democratic resilience.
+
+I am an ARC DECRA Fellow, Co-Director of the new [V-Dem Regional Centre for Australia and New Zealand](https://v-dem-anz.github.io/), Project Manager for Democracy and Technology at the [V-Dem Project](https://www.v-dem.net/), and co-founder and convenor of [QuantLab](https://quantilab.github.io). I also offer online workshops on [AI-assisted content analysis](https://instats.org/seminar/ai-assisted-content-analysis) and [LLM fine-tuning](https://doi.org/10.61700/YW2IS8JTEGGA12277). Before Melbourne, I held positions at [Goethe University Frankfurt](https://www.goethe-university-frankfurt.de/en?locale=en) and the V-Dem Institute in Gothenburg.
 
 My research interests are:
 
 - Democracy, authoritarianism, autocratization
 - Political communication, authoritarian informationalism
 - Quantitative and computational methods, large language models (LLMs)
+:::
 
-I am co-founder and convenor of [QuantLab](https://quantilab.github.io), a network group aiming to bring together social scientists at the University of Melbourne and beyond to share insights in cutting-edge computational and AI-assisted methods and research. I offer online workshops on how to use [LLMs for text analysis](https://instats.org/expert/seraphine-maerz-2?view=Seminars). Check out our new [quallmer R package](https://quallmer.github.io/quallmer/) - an easy-to-use toolbox for qualitative researchers to quickly apply LLMs to code and analyze their data.
+## Current Projects {#current}
+
+::: {.proj-grid}
+
+::: {.dash-card}
+::: {.thumb}
+![](images/isi-dashboard.jpg){fig-alt="Screenshot of the Illiberal Speech Index dashboard"}
+:::
+
+#### Words of Warning (ARC DECRA)
+
+My DECRA project (2026–2028) on how illiberal public discourse signals democratic decline, using large-scale text data from speeches, parliamentary debates and social media. The project's first paper, with Dean Schafer and Carsten Q. Schneider in *Comparative Political Studies*, introduces our Illiberal Speech Index.
+
+[Project →](https://findanexpert.unimelb.edu.au/project/25-3041-words-of-warning--how-illiberal-public-discourse-signals-democratic-decline){.dash-launch} · [Paper →](https://journals.sagepub.com/doi/10.1177/00104140261487983){.dash-launch} · [Shiny app →](https://validation.shinyapps.io/speeches/){.dash-launch} · [Replication →](https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/TK7Y3V){.dash-launch}
+:::
+
+::: {.dash-card}
+::: {.thumb}
+![](images/quallmer-logo.png){fig-alt="quallmer logo"}
+:::
+
+#### quallmer
+
+An R package for qualitative analysis with large language models, developed with Kenneth Benoit. Researchers define codebooks, apply LLM coding at scale, and document every step with audit trails and reliability checks.
+
+[Website and free tutorials →](https://quallmer.github.io/quallmer/){.dash-launch}
+:::
+
+::: {.dash-card}
+::: {.thumb}
+![](images/sage-logo.png){fig-alt="SAGE Publishing logo"}
+:::
+
+#### AI-Assisted Content Analysis
+
+A book under contract with SAGE, co-authored with Kenneth Benoit, on content analysis and coding with AI. It grows out of our quallmer R package and research on using large language models to analyze qualitative data.
+
+[Book project →](https://kenbenoit.net/projects/ai-assisted-content-analysis/){.dash-launch} · [quallmer →](https://quallmer.github.io/quallmer/){.dash-launch}
+:::
+
+::: {.dash-card}
+::: {.thumb}
+![](images/vdem_anz_logo.jpg){fig-alt="V-Dem Regional Center Australia and New Zealand logo"}
+:::
+
+#### V-Dem Regional Centre for Australia and New Zealand
+
+A new regional centre, run jointly by the Australian National University and the University of Melbourne, of which I am Co-Director. First public event: *Democratic Resilience in the Age of AI*, 9 December 2026.
+
+[Centre website →](https://v-dem-anz.github.io/){.dash-launch} · [Register →](https://events.humanitix.com/democratic-resilience-in-the-age-of-ai){.dash-launch}
+:::
+
+::: {.dash-card}
+::: {.thumb}
+![](images/vdem-llm-app.jpg){fig-alt="Screenshot of the V-Dem LLM evidence pilot app"}
+:::
+
+#### LLMs for V-Dem Coding Transparency
+
+With Nils B. Weidmann. We use large language models to generate sourced background evidence that V-Dem coders can verify. The pilot covers repression of civil society organizations in 179 countries in 2025.
+
+[Shiny app →](https://validation.shinyapps.io/vdm_llms/){.dash-launch}
+:::
+
 :::
 
 ## CV {#cv}
@@ -97,7 +163,7 @@ See also my [Google Scholar profile](https://scholar.google.com/citations?user=B
 
 #### Policy briefs
 
-- Seraphine F. Maerz, Svitlana Chernykh, and Constanza Sanhueza Petrarca. Addressing AI-powered threats to democracy. Policy report for the Robert Schumann Center (EUI) and European Commission, 2026. *Commissioned work*. [Access here](https://cadmus.eui.eu/entities/publication/b851f50c-5208-4e2b-a766-dba5f1b7bc3d).
+- Seraphine F. Maerz, Svitlana Chernykh, and Constanza Sanhueza Petrarca. Addressing AI-powered threats to democracy. Policy report for the Robert Schuman Centre (EUI) and European Commission, 2026. *Commissioned work*. [Access here](https://cadmus.eui.eu/entities/publication/b851f50c-5208-4e2b-a766-dba5f1b7bc3d).
 
 - Lisa Garbe, Seraphine F. Maerz, and Tina Freyburg. Wie Autokratien im Digitalen kooperieren – und warum das Folgen für die Informationsfreiheit hat. *De Facto*, 2026. [Access here](https://www.defacto.expert/2026/02/04/wie-autokratien-im-digitalen-kooperieren-und-warum-das-folgen-fuer-die-informationsfreiheit-hat/).
 
@@ -107,11 +173,11 @@ See also my [Google Scholar profile](https://scholar.google.com/citations?user=B
 
 - Amanda B. Edgell, Matthew C. Wilson, and Seraphine F. Maerz. Episodes of regime transformation: Assessing democratization and autocratization since 1900. *APSA Comparative Politics Newsletter*, Spring 2021. [Access here](https://www.comparativepoliticsnewsletter.org/wp-content/uploads/2021/05/2021_spring.pdf).
 
-- Palina Kolvani, Martin Lundstedt, Seraphine F. Maerz, Anna Lührmann, Jean Lachapelle, Sandra Grahn, and Amanda B. Edgell. Pandemic backsliding: Democracy and disinformation seven months into the Covid-19 pandemic. Policy Brief 25, V-Dem Institute, 2020. [Access here](https://www.v-dem.net/publications/briefing-papers/).
+- Palina Kolvani, Martin Lundstedt, Seraphine F. Maerz, Anna Lührmann, Jean Lachapelle, Sandra Grahn, and Amanda B. Edgell. Pandemic backsliding: Democracy and disinformation seven months into the Covid-19 pandemic. Policy Brief 25, V-Dem Institute, 2020. [Access here](https://www.v-dem.net/media/publications/v-dem_policybrief-25_201002_v2.pdf).
 
-- Amanda B. Edgell, Sandra Grahn, Jean Lachapelle, Anna Lührmann, and Seraphine F. Maerz. An update on pandemic backsliding: Democracy four months after the beginning of the Covid-19 pandemic. Policy Brief 24, V-Dem Institute, 2020. [Access here](https://www.v-dem.net/publications/briefing-papers/).
+- Amanda B. Edgell, Sandra Grahn, Jean Lachapelle, Anna Lührmann, and Seraphine F. Maerz. An update on pandemic backsliding: Democracy four months after the beginning of the Covid-19 pandemic. Policy Brief 24, V-Dem Institute, 2020. [Access here](https://www.v-dem.net/media/publications/v-dem_policybrief-24_update-pandemic-backsliding_200702.pdf).
 
-- Anna Lührmann, Amanda B. Edgell, and Seraphine F. Maerz. Pandemic backsliding: Does Covid-19 put democracy at risk? Policy Brief 23, V-Dem Institute, 2020. [Access here](https://www.v-dem.net/publications/briefing-papers/).
+- Anna Lührmann, Amanda B. Edgell, and Seraphine F. Maerz. Pandemic backsliding: Does Covid-19 put democracy at risk? Policy Brief 23, V-Dem Institute, 2020. [Access here](https://www.v-dem.net/pb.html).
 
 #### Book chapters and other publications
 
@@ -151,9 +217,26 @@ See also my [Google Scholar profile](https://scholar.google.com/citations?user=B
 
 I am Chief Investigator of an [Australian Research Council (ARC)](https://www.arc.gov.au/) DECRA project (2026-2028) on how illiberal public discourse signals democratic decline. In this project, I analyze large-scale text data from political speeches, parliamentary debates, and social media to investigate shifting public discourses in several democracies. For further information about this project, see [here.](https://findanexpert.unimelb.edu.au/project/25-3041-words-of-warning--how-illiberal-public-discourse-signals-democratic-decline)
 
+- **First paper of the project:** Maerz, Schafer, and Schneider. [Listening to leaders: Illiberal speech as a symptom of democratic decline](https://journals.sagepub.com/doi/10.1177/00104140261487983). *Comparative Political Studies*, Online First, 2026.
+- **Shiny app:** [Illiberal Speech Index dashboard](https://validation.shinyapps.io/speeches/)
+- **Data and code:** [Replication package (Harvard Dataverse)](https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/TK7Y3V)
+- **Project page:** [University of Melbourne](https://findanexpert.unimelb.edu.au/project/25-3041-words-of-warning--how-illiberal-public-discourse-signals-democratic-decline)
+
+### V-Dem Regional Centre for Australia and New Zealand
+
+I am Co-Director of the new [V-Dem Regional Centre for Australia and New Zealand](https://v-dem-anz.github.io/), run jointly by the Australian National University and the University of Melbourne. Our first public event, [*Democratic Resilience in the Age of AI*](https://events.humanitix.com/democratic-resilience-in-the-age-of-ai), takes place in Melbourne on 9 December 2026.
+
+### LLMs for V-Dem Coding Transparency
+
+Together with Nils B. Weidmann, I investigate how large language models can provide V-Dem coders with verifiable, referenced background information, making expert coding more transparent. Explore the pilot in our [Shiny app](https://validation.shinyapps.io/vdm_llms/).
+
+### V-Dem Project: Democracy and Technology
+
+I am Project Manager for the area Democracy and Technology at the [Varieties of Democracy (V-Dem) Project](https://www.v-dem.net/), the world's largest source of data on democracy.
+
 ### Smart Authoritarianism? Comparing the Internet Strategies of Authoritarian Regimes
 
-I was Principal Investigator and Project Leader of a project on authoritarian Internet strategies (2021-2024), the project was funded by the [German Research Foundation (DFG)](https://www.dfg.de/en/index.jsp) and affiliated with the Institute of Political Science at the Goethe University Frankfurt (Germany), see also [here](https://www.fb03.uni-frankfurt.de/108463498/Schwerpunkt_Methoden_der_Qualitativen_Empirischen_Sozialforschung).
+I was Principal Investigator and Project Leader of a project on authoritarian Internet strategies (2021-2024), the project was funded by the [German Research Foundation (DFG)](https://www.dfg.de/en/index.jsp) and affiliated with the Institute of Political Science at the Goethe University Frankfurt (Germany).
 Together with my team and in collaboration with Tina Freyburg (University of St. Gallen) and Lisa Garbe (WZB), we released TOSCO2.0, an updated dataset on ownership structures of Internet Service Providers (ISPs), more information [here](https://tosco.shinyapps.io/data/).
 
 ### Neo-Authoritarianism in Europe and the Liberal Democratic Response (AUTHLIB)
@@ -258,4 +341,4 @@ Through [QuantLab Sharezone](https://quantilab.github.io/sharezone/), I contribu
 
 #### Further information
 
-In 2016, I graduated from the [CTL Program](https://ctl.ceu.edu/) for [Excellence in Teaching in Higher Education](https://drive.google.com/open?id=1KXPcd8kNd5nVi4Ly4i94Nl_SExn5GMFa) at CEU. Contact me for further material such as my teaching philosophy, sample syllabi, slides or course evaluations.
+In 2016, I graduated from the [CTL Program](https://ctl.ceu.edu/) for Excellence in Teaching in Higher Education at CEU. Contact me for further material such as my teaching philosophy, sample syllabi, slides or course evaluations.

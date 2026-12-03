@@ -138,14 +138,14 @@ Co-Principal Investigator
 
 ## Policy Reports & Briefs
 
-- Maerz, S.F., Chernykh, S., & Sanhueza Petrarca, C. "Addressing AI-Powered Threats to Democracy." [Policy Report for Robert Schumann Center (EUI)](https://cadmus.eui.eu/entities/publication/b851f50c-5208-4e2b-a766-dba5f1b7bc3d) and European Commission, 2026. *Commissioned work.*
+- Maerz, S.F., Chernykh, S., & Sanhueza Petrarca, C. "Addressing AI-Powered Threats to Democracy." [Policy Report for Robert Schuman Centre (EUI)](https://cadmus.eui.eu/entities/publication/b851f50c-5208-4e2b-a766-dba5f1b7bc3d) and European Commission, 2026. *Commissioned work.*
 - Garbe, L., Maerz, S.F., & Freyburg, T. "Wie Autokratien im Digitalen kooperieren." [*De Facto*](https://www.defacto.expert/2026/02/04/wie-autokratien-im-digitalen-kooperieren-und-warum-das-folgen-fuer-die-informationsfreiheit-hat/), 2026.
 - Maerz, S.F., Edgell, A.B., & Lachapelle, J. "Pandemic Backsliding – Demokratien im Ausnahmezustand während COVID-19." [*De Facto*](https://www.defacto.expert/2022/03/29/pandemic-backsliding-demokratien-im-ausnahmezustand-waehrend-covid-19/), 2022.
 - Edgell, A.B., Wilson, M.C., & Maerz, S.F. "Episodes of Regime Transformation." [*APSA Comparative Politics Newsletter*](https://www.comparativepoliticsnewsletter.org/wp-content/uploads/2021/05/2021_spring.pdf), Spring 2021.
 - Maerz, S.F. & Mechkova, V. Policy Report for USAID on e-government, 2021. *Commissioned work.*
-- Kolvani, P. et al. (incl. Maerz, S.F.). "Pandemic Backsliding: Democracy and Disinformation Seven Months into the Covid-19 Pandemic." [Policy Brief 25](https://www.v-dem.net/publications/briefing-papers/), V-Dem Institute, 2020.
-- Edgell, A.B. et al. (incl. Maerz, S.F.). "An Update on Pandemic Backsliding." [Policy Brief 24](https://www.v-dem.net/publications/briefing-papers/), V-Dem Institute, 2020.
-- Lührmann, A., Edgell, A.B., & Maerz, S.F. "Pandemic Backsliding: Does Covid-19 Put Democracy at Risk?" [Policy Brief 23](https://www.v-dem.net/publications/briefing-papers/), V-Dem Institute, 2020.
+- Kolvani, P. et al. (incl. Maerz, S.F.). "Pandemic Backsliding: Democracy and Disinformation Seven Months into the Covid-19 Pandemic." [Policy Brief 25](https://www.v-dem.net/media/publications/v-dem_policybrief-25_201002_v2.pdf), V-Dem Institute, 2020.
+- Edgell, A.B. et al. (incl. Maerz, S.F.). "An Update on Pandemic Backsliding." [Policy Brief 24](https://www.v-dem.net/media/publications/v-dem_policybrief-24_update-pandemic-backsliding_200702.pdf), V-Dem Institute, 2020.
+- Lührmann, A., Edgell, A.B., & Maerz, S.F. "Pandemic Backsliding: Does Covid-19 Put Democracy at Risk?" [Policy Brief 23](https://www.v-dem.net/pb.html), V-Dem Institute, 2020.
 
 ## V-Dem Democracy Reports
 
@@ -202,6 +202,7 @@ Co-Principal Investigator
 
 ## Leadership & Service
 
+- Co-Director, V-Dem Regional Centre for Australia and New Zealand, University of Melbourne, jointly with ANU (2026–present)
 - Faculty Representative in the University of Melbourne's AI for Research Committee (2026–present)
 - Research Integrity Advisor, Faculty of Arts, SSPS, University of Melbourne (2026)
 - Academic Programs Committee & Academic Board member, University of Melbourne (2025–2026)
@@ -209,6 +210,7 @@ Co-Principal Investigator
 - Co-founder and convenor, [QuantLab](https://quantilab.github.io/) – Network and seminar/workshop series for quantitative and computational social science at UniMelb (2024–present)
 - Series Editor, Routledge "Democratization and Autocratization Studies" (2022–present)
 - Guest Editor, *Democratization* Special Issue on Digital Authoritarianism (2026)
+- Project Manager, Democracy and Technology, [V-Dem Project](https://www.v-dem.net/) (current)
 - Research Associate, V-Dem Institute (ongoing)
 - Deputy Director & Steering Committee Member, V-Dem Institute (2020–2021)
 - Coordinator, ERASMUS exchange programs, University of Freiburg (2018)
@@ -224,6 +226,7 @@ Co-Principal Investigator
 
 ## Invited Talks and Events
 
+- University of Melbourne (Dec. 2026): Organisation of a workshop and a public event on "Democratic Resilience in the Age of AI"
 - ANU, School of Politics and International Relations (Sept. 2026): Guest lecture on authoritarian informationalism, "Democracy and Dictatorship" seminar
 - [FIRSA Webinar](https://firsa.eu/posts/llms_webinar/) (June 2026): "Quantitative Text Analysis in the Age of LLMs"
 - SICSS Melbourne, Australian Internet Observatory (June 2026): LLMs for Text Analysis workshop
@@ -273,5 +276,5 @@ Co-Principal Investigator
 
 \vfill
 \begin{center}
-{\small\color{gray}Last updated: September 2026}
+{\small\color{gray}Last updated: November 2026}
 \end{center}
